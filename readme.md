@@ -1,0 +1,1 @@
+Bu loyiha birbalo birbalo
